@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse my ESP32, Arduino, and Chrome extension projects">
+    <title>Projects | ESP32 & Microcontroller Projects</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="nav-logo">
+                <a href="index.html" class="logo-link">
+                    <span class="logo-icon">⚡</span>
+                    <span class="logo-text">ESP32 Projects</span>
+                </a>
+            </div>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="projects.html" class="nav-link active">Projects</a></li>
+                <li><a href="blog.html" class="nav-link">Blog</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="support.html" class="nav-link nav-cta">Support</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="themeToggle" class="theme-toggle"><span class="theme-icon">🌙</span></button>
+                <a href="admin.html" class="admin-link">⚙️</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">My Projects</h1>
+            <p class="page-subtitle">Innovative solutions in embedded systems and web development</p>
+        </div>
+    </section>
+
+    <section class="projects-page">
+        <div class="container">
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="esp32">ESP32</button>
+                <button class="filter-btn" data-filter="arduino">Arduino</button>
+                <button class="filter-btn" data-filter="chrome">Chrome Extensions</button>
+                <button class="filter-btn" data-filter="iot">IoT</button>
+            </div>
+
+            <div class="projects-grid">
+                <article class="project-card" data-category="esp32">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&h=600&fit=crop" alt="Weather Station">
+                        <div class="project-overlay">
+                            <span class="project-category">ESP32</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Smart Weather Station</h3>
+                        <p class="project-description">
+                            IoT weather monitoring system with real-time data display and historical analytics.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">ESP32</span>
+                            <span class="tag">IoT</span>
+                            <span class="tag">Web API</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-primary btn-sm">View Details</a>
+                            <a href="#" class="btn btn-outline btn-sm">GitHub</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="chrome">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&h=600&fit=crop" alt="Chrome Extension">
+                        <div class="project-overlay">
+                            <span class="project-category">Chrome Extension</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">DevTools Enhancer</h3>
+                        <p class="project-description">
+                            Supercharge your development workflow with custom shortcuts and productivity tools.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Chrome API</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-primary btn-sm">View Details</a>
+                            <a href="#" class="btn btn-outline btn-sm">GitHub</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="arduino">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1608564697071-ddf911d81370?w=800&h=600&fit=crop" alt="Robot Car">
+                        <div class="project-overlay">
+                            <span class="project-category">Arduino</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Autonomous Robot Car</h3>
+                        <p class="project-description">
+                            Self-navigating robot with ultrasonic sensors and pathfinding algorithms.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Arduino</span>
+                            <span class="tag">Robotics</span>
+                            <span class="tag">C++</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-primary btn-sm">View Details</a>
+                            <a href="#" class="btn btn-outline btn-sm">GitHub</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="iot">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1558002038-1055907df827?w=800&h=600&fit=crop" alt="Smart Home">
+                        <div class="project-overlay">
+                            <span class="project-category">IoT</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Smart Home Hub</h3>
+                        <p class="project-description">
+                            Central control system for home automation with voice control and mobile app.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">ESP32</span>
+                            <span class="tag">MQTT</span>
+                            <span class="tag">Node.js</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-primary btn-sm">View Details</a>
+                            <a href="#" class="btn btn-outline btn-sm">GitHub</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="esp32">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=800&h=600&fit=crop" alt="Air Quality Monitor">
+                        <div class="project-overlay">
+                            <span class="project-category">ESP32</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Air Quality Monitor</h3>
+                        <p class="project-description">
+                            Real-time air quality tracking with multiple sensors and cloud data logging.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">ESP32</span>
+                            <span class="tag">Sensors</span>
+                            <span class="tag">Firebase</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-primary btn-sm">View Details</a>
+                            <a href="#" class="btn btn-outline btn-sm">GitHub</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="chrome">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop" alt="Tab Manager">
+                        <div class="project-overlay">
+                            <span class="project-category">Chrome Extension</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Advanced Tab Manager</h3>
+                        <p class="project-description">
+                            Organize and manage browser tabs efficiently with smart grouping and search.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">React</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-primary btn-sm">View Details</a>
+                            <a href="#" class="btn btn-outline btn-sm">GitHub</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2024 ESP32 Projects. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <style>
+        .page-header {
+            padding: calc(var(--nav-height) + var(--spacing-2xl)) 0 var(--spacing-xl);
+            text-align: center;
+            background: linear-gradient(135deg, rgba(0, 102, 255, 0.05) 0%, rgba(0, 212, 170, 0.05) 100%);
+        }
+        .page-title {
+            font-family: var(--font-display);
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 800;
+            margin-bottom: var(--spacing-sm);
+        }
+        .page-subtitle {
+            font-size: 1.25rem;
+            color: var(--text-secondary);
+        }
+        .projects-page {
+            padding: var(--spacing-2xl) 0;
+        }
+        .filter-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: var(--spacing-sm);
+            justify-content: center;
+            margin-bottom: var(--spacing-xl);
+        }
+        .filter-btn {
+            padding: 0.75rem 1.5rem;
+            border: 2px solid var(--border);
+            border-radius: var(--radius-md);
+            font-weight: 600;
+            transition: all var(--transition-base);
+            background: var(--surface);
+            color: var(--text-primary);
+        }
+        .filter-btn.active,
+        .filter-btn:hover {
+            background: var(--primary);
+            border-color: var(--primary);
+            color: white;
+        }
+        .project-links {
+            display: flex;
+            gap: var(--spacing-sm);
+            margin-top: var(--spacing-md);
+        }
+        .btn-sm {
+            padding: 0.5rem 1rem;
+            font-size: 0.875rem;
+        }
+    </style>
+</body>
+</html>

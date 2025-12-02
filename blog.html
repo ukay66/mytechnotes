@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tutorials and guides for ESP32, Arduino, and embedded systems">
+    <title>Blog & Tutorials | ESP32 Projects</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="nav-logo">
+                <a href="index.html" class="logo-link">
+                    <span class="logo-icon">⚡</span>
+                    <span class="logo-text">ESP32 Projects</span>
+                </a>
+            </div>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="projects.html" class="nav-link">Projects</a></li>
+                <li><a href="blog.html" class="nav-link active">Blog</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="support.html" class="nav-link nav-cta">Support</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="themeToggle" class="theme-toggle"><span class="theme-icon">🌙</span></button>
+                <a href="admin.html" class="admin-link">⚙️</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Blog & Tutorials</h1>
+            <p class="page-subtitle">Learn embedded systems and IoT development</p>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search tutorials..." />
+            </div>
+        </div>
+    </section>
+
+    <section class="blog-page">
+        <div class="container">
+            <div class="blog-grid">
+                <article class="blog-card">
+                    <div class="blog-header">
+                        <span class="blog-date">Nov 28, 2024</span>
+                        <span class="blog-category">Tutorial</span>
+                    </div>
+                    <h3 class="blog-title">Getting Started with ESP32: Complete Beginner's Guide</h3>
+                    <p class="blog-excerpt">
+                        Learn how to set up your ESP32 development environment, upload your first program, 
+                        and understand the basics of this powerful microcontroller. Perfect for beginners!
+                    </p>
+                    <div class="blog-footer">
+                        <span class="read-time">8 min read</span>
+                        <a href="#" class="blog-link">Read More →</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-header">
+                        <span class="blog-date">Nov 25, 2024</span>
+                        <span class="blog-category">Chrome Extension</span>
+                    </div>
+                    <h3 class="blog-title">Building Chrome Extensions with Manifest V3</h3>
+                    <p class="blog-excerpt">
+                        A comprehensive guide to creating modern Chrome extensions using Manifest V3 specifications,
+                        with practical examples and best practices for 2024.
+                    </p>
+                    <div class="blog-footer">
+                        <span class="read-time">12 min read</span>
+                        <a href="#" class="blog-link">Read More →</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-header">
+                        <span class="blog-date">Nov 20, 2024</span>
+                        <span class="blog-category">IoT</span>
+                    </div>
+                    <h3 class="blog-title">Connecting ESP32 to Home Assistant</h3>
+                    <p class="blog-excerpt">
+                        Step-by-step guide to integrate your ESP32 projects with Home Assistant for smart home
+                        automation using MQTT, ESPHome, and custom components.
+                    </p>
+                    <div class="blog-footer">
+                        <span class="read-time">15 min read</span>
+                        <a href="#" class="blog-link">Read More →</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-header">
+                        <span class="blog-date">Nov 15, 2024</span>
+                        <span class="blog-category">Hardware</span>
+                    </div>
+                    <h3 class="blog-title">Understanding ESP32 GPIO and Pin Configuration</h3>
+                    <p class="blog-excerpt">
+                        Deep dive into ESP32 GPIO capabilities, pin modes, interrupts, and best practices
+                        for hardware interfacing in your embedded projects.
+                    </p>
+                    <div class="blog-footer">
+                        <span class="read-time">10 min read</span>
+                        <a href="#" class="blog-link">Read More →</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-header">
+                        <span class="blog-date">Nov 10, 2024</span>
+                        <span class="blog-category">Web Development</span>
+                    </div>
+                    <h3 class="blog-title">Creating Real-Time Dashboards for IoT Devices</h3>
+                    <p class="blog-excerpt">
+                        Build responsive web dashboards for your IoT projects using WebSockets, charts,
+                        and real-time data visualization techniques.
+                    </p>
+                    <div class="blog-footer">
+                        <span class="read-time">18 min read</span>
+                        <a href="#" class="blog-link">Read More →</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-header">
+                        <span class="blog-date">Nov 5, 2024</span>
+                        <span class="blog-category">Security</span>
+                    </div>
+                    <h3 class="blog-title">Securing Your IoT Devices: Best Practices</h3>
+                    <p class="blog-excerpt">
+                        Essential security practices for IoT development including encryption, authentication,
+                        and secure communication protocols for ESP32 projects.
+                    </p>
+                    <div class="blog-footer">
+                        <span class="read-time">14 min read</span>
+                        <a href="#" class="blog-link">Read More →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2024 ESP32 Projects. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <style>
+        .page-header {
+            padding: calc(var(--nav-height) + var(--spacing-2xl)) 0 var(--spacing-xl);
+            text-align: center;
+            background: linear-gradient(135deg, rgba(0, 102, 255, 0.05) 0%, rgba(0, 212, 170, 0.05) 100%);
+        }
+        .page-title {
+            font-family: var(--font-display);
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 800;
+            margin-bottom: var(--spacing-sm);
+        }
+        .page-subtitle {
+            font-size: 1.25rem;
+            color: var(--text-secondary);
+            margin-bottom: var(--spacing-lg);
+        }
+        .search-box {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .search-box input {
+            width: 100%;
+            padding: 1rem 1.5rem;
+            border: 2px solid var(--border);
+            border-radius: var(--radius-md);
+            background: var(--background);
+            color: var(--text-primary);
+            font-family: inherit;
+            font-size: 1rem;
+            transition: border-color var(--transition-base);
+        }
+        .search-box input:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+        .blog-page {
+            padding: var(--spacing-2xl) 0;
+        }
+    </style>
+</body>
+</html>
